@@ -13,6 +13,9 @@ import {createB5ReferenceStudy} from '../scripts/b5-reference-study.mjs';
 import {writeSyntheticB5RelayRehearsal} from './helpers/b5-rehearsal-fixture.mjs';
 import {writeSyntheticB5PngReview} from './helpers/b5-png-review-fixture.mjs';
 import {initB5} from '../scripts/character-explainer.mjs';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 // Synthetic protocol fixtures only. The generated square/tone has NOT received
 // real creative, human, audio or user approval. Filled reports test schema only.
